@@ -1,0 +1,38 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  html {
+    @apply antialiased;
+  }
+
+  body {
+    @apply bg-cream-50 text-cream-800;
+  }
+
+  h1, h2, h3, h4, h5, h6 {
+    @apply font-display text-cream-900;
+  }
+
+  /* Custom scrollbar for premium feel */
+  ::-webkit-scrollbar {
+    width: 8px;
+  }
+  ::-webkit-scrollbar-track {
+    @apply bg-cream-50;
+  }
+  ::-webkit-scrollbar-thumb {
+    @apply bg-cream-200 transition-colors hover:bg-cream-800/20;
+  }
+}
+
+@layer components {
+  .section-padding {
+    @apply py-section md:py-section;
+  }
+  
+  .container-custom {
+    @apply max-w-7xl mx-auto px-6 md:px-12 lg:px-16;
+  }
+}
